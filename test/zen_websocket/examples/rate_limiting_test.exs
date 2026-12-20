@@ -236,16 +236,16 @@ defmodule ZenWebsocket.Examples.RateLimitingTest do
 
       {:ok, ^deribit_limiter} = RateLimiter.init(deribit_limiter, deribit_config)
 
-      client_id = System.get_env("DERIBIT_CLIENT_ID")
-      client_secret = System.get_env("DERIBIT_CLIENT_SECRET")
+      client_id = System.get_env("DERIBIT_TESTNET_API_KEY")
+      client_secret = System.get_env("DERIBIT_TESTNET_API_SECRET")
 
       if is_nil(client_id) or is_nil(client_secret) do
         flunk("""
         Missing Deribit testnet credentials!
 
         Set these environment variables:
-          export DERIBIT_CLIENT_ID="your_client_id"
-          export DERIBIT_CLIENT_SECRET="your_client_secret"
+          export DERIBIT_TESTNET_API_KEY="your_client_id"
+          export DERIBIT_TESTNET_API_SECRET="your_client_secret"
 
         Get credentials at: https://test.deribit.com
         """)

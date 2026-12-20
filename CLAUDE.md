@@ -148,8 +148,8 @@ All examples are written and tested in-tree under `lib/zen_websocket/examples/` 
 
 ### Environment Setup
 ```bash
-export DERIBIT_CLIENT_ID="your_client_id"
-export DERIBIT_CLIENT_SECRET="your_client_secret"
+export DERIBIT_TESTNET_API_KEY="your_client_id"
+export DERIBIT_TESTNET_API_SECRET="your_client_secret"
 ```
 
 ### ZenWebsocket.Config Options

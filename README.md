@@ -209,8 +209,8 @@ end
 # Configure Deribit credentials. Opts are a keyword list; the endpoint is
 # selected with `:url` (it defaults to test.deribit.com when omitted).
 config = [
-  client_id: System.get_env("DERIBIT_CLIENT_ID"),
-  client_secret: System.get_env("DERIBIT_CLIENT_SECRET"),
+  client_id: System.get_env("DERIBIT_TESTNET_API_KEY"),
+  client_secret: System.get_env("DERIBIT_TESTNET_API_SECRET"),
   url: "wss://test.deribit.com/ws/api/v2"
 ]
 

@@ -241,8 +241,8 @@ alias ZenWebsocket.Examples.DeribitGenServerAdapter
   DeribitGenServerAdapter.start_link(
     name: MyApp.Deribit,
     url: "wss://test.deribit.com/ws/api/v2",
-    client_id: System.get_env("DERIBIT_CLIENT_ID"),
-    client_secret: System.get_env("DERIBIT_CLIENT_SECRET")
+    client_id: System.get_env("DERIBIT_TESTNET_API_KEY"),
+    client_secret: System.get_env("DERIBIT_TESTNET_API_SECRET")
   )
 
 :ok = DeribitGenServerAdapter.authenticate(adapter)
@@ -265,8 +265,8 @@ you thread through `authenticate/1`, `subscribe/2`, `unsubscribe/2`, and
 {:ok, adapter} =
   ZenWebsocket.Examples.DeribitAdapter.connect(
     url: "wss://test.deribit.com/ws/api/v2",
-    client_id: System.get_env("DERIBIT_CLIENT_ID"),
-    client_secret: System.get_env("DERIBIT_CLIENT_SECRET"),
+    client_id: System.get_env("DERIBIT_TESTNET_API_KEY"),
+    client_secret: System.get_env("DERIBIT_TESTNET_API_SECRET"),
     heartbeat_interval: 30
   )
 
@@ -713,8 +713,8 @@ benchmark suite — measure your own workload rather than assuming figures.
 For platform integrations:
 ```bash
 # Deribit
-export DERIBIT_CLIENT_ID="your_client_id"
-export DERIBIT_CLIENT_SECRET="your_client_secret"
+export DERIBIT_TESTNET_API_KEY="your_client_id"
+export DERIBIT_TESTNET_API_SECRET="your_client_secret"
 ```
 
 ## Best Practices Summary
